@@ -9,3 +9,7 @@
 
 # 关键词
 记忆，存算分离，多线程，训练
+
+## License
+
+New versions of the original project material are available under [AOL-Network-NA-1.0](LICENSE). Previously released versions retain their original terms.
